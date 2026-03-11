@@ -1,0 +1,1 @@
+console.log('This is my training ground for JavaScript');
